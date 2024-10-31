@@ -1,6 +1,6 @@
 # MyTube.YouTube
-## `__init__()`
-### `link`
+### `__init__`
+#### `link`
 _string_
 
 ## Properties
@@ -43,7 +43,7 @@ _MyTube.StreamsManager_
 
 ## Methods
 
-### `download()`
+### `download`
 _MyTube.Downloader_ — Initiates the download process for the video or audio
 #### `video`
 _MyTube.Stream_ (optional) — Video stream object
